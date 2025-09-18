@@ -1,0 +1,64 @@
+{
+  "words": [
+    {
+      "id": 1,
+      "english": "hello",
+      "russian": "привет",
+      "category": "greetings"
+    },
+    {
+      "id": 2,
+      "english": "goodbye", 
+      "russian": "до свидания",
+      "category": "greetings"
+    },
+    {
+      "id": 3,
+      "english": "thank you",
+      "russian": "спасибо",
+      "category": "greetings"
+    },
+    {
+      "id": 4,
+      "english": "please",
+      "russian": "пожалуйста",
+      "category": "greetings"
+    },
+    {
+      "id": 5,
+      "english": "yes",
+      "russian": "да",
+      "category": "basic"
+    },
+    {
+      "id": 6,
+      "english": "no",
+      "russian": "нет", 
+      "category": "basic"
+    },
+    {
+      "id": 7,
+      "english": "water",
+      "russian": "вода",
+      "category": "food"
+    },
+    {
+      "id": 8,
+      "english": "food",
+      "russian": "еда",
+      "category": "food"
+    },
+    {
+      "id": 9,
+      "english": "house",
+      "russian": "дом",
+      "category": "places"
+    },
+    {
+      "id": 10,
+      "english": "time",
+      "russian": "время",
+      "category": "basic"
+    }
+  ]
+}
